@@ -10,12 +10,12 @@ The huberized pinball loss improves the robustness of standard pinball loss agai
 ## File structure
 ```
 
-©À©¤©¤ main_hpsvm.m                 % Main script: data loading, train/test split, prediction, evaluation and plotting
-©À©¤©¤ hpsvm_pg.m                   % Core solver: Nesterov accelerated proximal gradient for HPSVM
-©À©¤©¤ huber_pinball_loss.m         % Huberized pinball loss function
-©À©¤©¤ huber_pinball_deriv.m        % Derivative of the huberized pinball loss
-©À©¤©¤ X.txt                        % Feature matrix, each row corresponds to one sample
-©À©¤©¤ Y.txt                        % Label vector with entries +1 / -1
+ main_hpsvm.m                 % Main script: data loading, train/test split, prediction, evaluation and plotting
+ hpsvm_pg.m                   % Core solver: Nesterov accelerated proximal gradient for HPSVM
+ huber_pinball_loss.m         % Huberized pinball loss function
+ huber_pinball_deriv.m        % Derivative of the huberized pinball loss
+ X.txt                        % Feature matrix, each row corresponds to one sample
+ Y.txt                        % Label vector with entries +1 / -1
 
 ## Requirements
 - MATLAB (Statistics and Machine Learning Toolbox required for `cvpartition`)
